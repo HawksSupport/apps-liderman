@@ -1,13 +1,17 @@
 {
-    "name": "update.apk",
-    "size": 511771000,
-    "compressedSize": 1327288,
-    "app": {
-      "name": "Liderman Agente",
-      "package": "com.hawkstec.app.demo",
-      "version": {
-        "code": 10006,
-        "name": "1.0.6"
-      }
-    }
+  "name": "update.apk",
+  "size": 511771000,
+  "compressedSize": 1327288,
+  "app": {
+    "name": "Liderman Agente",
+    "package": "com.hawkstec.app.demo",
+    "version": {
+      "code": 10012,
+      "name": "1.0.12"
+    },
+    "minCode": 10012
+  },
+  "apk": {
+    "url": "https://raw.githubusercontent.com/HawksSupport/apps-liderman/master/guardia/update.apk"
   }
+}
