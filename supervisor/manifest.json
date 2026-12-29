@@ -1,13 +1,17 @@
 {
-    "name": "update.apk",
-    "size": 511771,
-    "compressedSize": 1327288,
-    "app": {
-      "name": "Liderman Supervisor",
-      "package": "com.hawkstec.app_sup.demo",
-      "version": {
-        "code": 10006,
-        "name": "1.0.6"
-      }
-    }
+  "name": "update.apk",
+  "size": 511771,
+  "compressedSize": 1327288,
+  "app": {
+    "name": "Liderman Supervisor",
+    "package": "com.hawkstec.app_sup.demo",
+    "version": {
+      "code": 10011,
+      "name": "1.0.11"
+    },
+    "minCode": 10011
+  },
+  "apk": {
+    "url": "https://raw.githubusercontent.com/HawksSupport/apps-liderman/master/supervisor/update.apk"
   }
+}
